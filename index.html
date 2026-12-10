@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document Title</title>
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar" id="navbar">
+    <div class="nav-container">
+        <!-- Brand / Logo -->
+         <div class="nav-logo">
+             <img src="images/your-transparent-photo.png" width="60" alt="">
+             <a href="#home" class="nav-logo">Toha<span>.</span></a>
+              </div>
+        
+        <!-- Navigation Links -->
+        <nav class="nav-menu" id="navMenu">
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <!-- Mobile CTA -->
+            <a href="#contact" class="nav-cta mobile-cta">Let's Talk</a>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Hamburger Toggle -->
+        <div class="nav-actions">
+            <a href="#contact" class="nav-cta desktop-cta">Let's Talk</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section HTML (Place inside <main>) -->
+<section class="hero">
+    <div class="hero-container">
+        <!-- Left Column: Content -->
+        <div class="hero-content">
+            <span class="tagline">A world class developer.</span>
+            <h1 class="heading">I Am <span>Golam Toha Mohaddis</span></h1>
+            <p class="description">
+                Passionate about crafting high-performance, user-centric web experiences. 
+                I turn complex problems into clean, scalable, and visually engaging digital products.
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn-hire">Hire Me</a>
+            </div>
+        </div>
+
+        <!-- Right Column: Transparent Image -->
+        <div class="hero-image">
+            <div class="image-glow"></div>
+            <!-- Replace src with your transparent PNG image -->
+            <img src="images/your-transparent-photo.png" alt="Golam Toha Mohaddis">
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="about-container">
+        <!-- Left Column: Visual Card / Portrait -->
+        <div class="about-visual reveal">
+            <div class="about-card">
+                <img src="images/your-transparent-photo.png" alt="Golam Toha Mohaddis Working">
+                <div class="experience-badge">
+                    <span class="exp-number">5+</span>
+                    <span class="exp-text">Years of<br>Experience</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Bio & Interactive Tabs -->
+        <div class="about-content reveal">
+            <span class="section-tag">About Me</span>
+            <h2 class="section-title">Designing & Building <span>Digital Products</span> That Matter.</h2>
+            <p class="about-description">
+                I am Golam Toha Mohaddis, a UI/UX designer and full-stack web developer focused on bridging the gap between clean visual design and high-performance code. I specialize in turning complex ideas into intuitive, responsive, and accessible web applications.
+            </p>
+
+            <!-- Interactive Tabs -->
+            <div class="about-tabs">
+                <button class="tab-btn active" data-tab="skills">Core Skills</button>
+                <button class="tab-btn" data-tab="experience">Experience</button>
+                <button class="tab-btn" data-tab="education">Education</button>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="tab-content active" id="skills">
+                <ul class="about-list">
+                    <li><strong>UI/UX Design:</strong> Wireframing, Prototyping, Figma, Canva, Design Systems</li>
+                    <li><strong>Frontend Development:</strong> Semantic HTML5, Modern CSS3, JavaScript (ES6+), React</li>
+                    <li><strong>Performance & Accessibility:</strong> Responsive Grids, WCAG Standards, SEO Optimization</li>
+                </ul>
+            </div>
+
+            <div class="tab-content" id="experience">
+                <ul class="about-list">
+                    <li><strong>Senior UI/UX & Web Developer</strong> — Freelance & Global Clients (2023 – Present)</li>
+                    <li><strong>Frontend Web Designer</strong> — Creative Digital Studio (2021 – 2023)</li>
+                </ul>
+            </div>
+
+            <div class="tab-content" id="education">
+                <ul class="about-list">
+                    <li><strong>B.Sc. in Computer Science & Engineering</strong> — Focus on Human-Computer Interaction</li>
+                    <li><strong>Certified UI/UX Design Specialist</strong> — Design & Prototyping Mastery</li>
+                </ul>
+            </div>
+
+            <div class="about-actions">
+                <a href="your-cv.pdf" download class="btn-hire">Download CV</a>
+            </div>
+        </div>
+    </div>
+</section>
+    
+<!-- Services Section -->
+<section class="services" id="services">
+    <div class="services-container">
+        <div class="services-header">
+            <h2 class="services-title">My Services</h2>
+            <p class="services-subtitle">
+                I offer a range of services to help you bring your digital vision to life.
+            </p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Service Card 1 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3 class="service-title">UI/UX Design</h3>
+                <p class="service-text">
+                    Creating intuitive and engaging user experiences with a focus on usability and aesthetics.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More
+                    <span>&rarr;</span>
+                </a>
+            </div>
+
+            <!-- Service Card 2 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3 class="service-title">Web Development</h3>
+                <p class="service-text">
+                    Building responsive and high-performance websites using modern technologies.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More
+                    <span>&rarr;</span>
+                </a>
+            </div>
+
+            <!-- Service Card 3 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3 class="service-title">App Development</h3>
+                <p class="service-text">
+                    Developing cross-platform mobile applications with seamless user experiences.
+                </p>
+                <a href="#contact" class="service-link">
+                    Learn More
+                    <span>&rarr;</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+    <div class="portfolio-container">
+        <!-- Section Header -->
+        <div class="portfolio-header reveal">
+            <span class="section-tag">Selected Work</span>
+            <h2 class="section-title">Featured <span>Portfolio</span> Projects.</h2>
+            <p class="portfolio-subtitle">
+                A curated collection of UI/UX systems, interactive web applications, and conversion-focused landing pages crafted with precision.
+            </p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="portfolio-filters reveal">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+            <button class="filter-btn" data-filter="frontend">Frontend Dev</button>
+            <button class="filter-btn" data-filter="branding">Canva & Brand</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <article class="portfolio-card reveal" data-category="uiux">
+                <div class="portfolio-thumb">
+                    <img src="project-fintech-ui.jpg" alt="FinPulse Dashboard UI/UX">
+                    <div class="portfolio-overlay">
+                        <a href="#contact" class="portfolio-action">View Case Study &rarr;</a>
+                    </div>
+                </div>
+                <div class="portfolio-body">
+                    <div class="portfolio-meta">
+                        <span class="portfolio-cat">UI/UX Design</span>
+                        <span class="portfolio-tool">Figma</span>
+                    </div>
+                    <h3 class="portfolio-title">FinPulse — Wealth & Analytics App</h3>
+                    <p class="portfolio-desc">
+                        End-to-end mobile and web interface with clean data visualization, accessible contrast, and streamlined onboarding.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="portfolio-card reveal" data-category="frontend">
+                <div class="portfolio-thumb">
+                    <img src="project-saas-web.jpg" alt="CloudScale SaaS Landing Page">
+                    <div class="portfolio-overlay">
+                        <a href="#contact" class="portfolio-action">Live Preview &rarr;</a>
+                    </div>
+                </div>
+                <div class="portfolio-body">
+                    <div class="portfolio-meta">
+                        <span class="portfolio-cat">Frontend Dev</span>
+                        <span class="portfolio-tool">HTML • CSS • JS</span>
+                    </div>
+                    <h3 class="portfolio-title">CloudScale — Developer Platform</h3>
+                    <p class="portfolio-desc">
+                        High-speed responsive web experience featuring custom micro-interactions, smooth scrolling, and modular components.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="portfolio-card reveal" data-category="branding">
+                <div class="portfolio-thumb">
+                    <img src="project-brand-kit.jpg" alt="Studio Lumina Brand & Social Kit">
+                    <div class="portfolio-overlay">
+                        <a href="#contact" class="portfolio-action">Inspect Kit &rarr;</a>
+                    </div>
+                </div>
+                <div class="portfolio-body">
+                    <div class="portfolio-meta">
+                        <span class="portfolio-cat">Canva & Brand</span>
+                        <span class="portfolio-tool">Canva • Figma</span>
+                    </div>
+                    <h3 class="portfolio-title">Studio Lumina — Visual Identity Kit</h3>
+                    <p class="portfolio-desc">
+                        Cohesive social media templates, pitch deck layouts, and brand guidelines built for rapid multi-channel publishing.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="portfolio-card reveal" data-category="frontend">
+                <div class="portfolio-thumb">
+                    <img src="project-commerce-ui.jpg" alt="Veloce E-Commerce Storefront">
+                    <div class="portfolio-overlay">
+                        <a href="#contact" class="portfolio-action">Live Preview &rarr;</a>
+                    </div>
+                </div>
+                <div class="portfolio-body">
+                    <div class="portfolio-meta">
+                        <span class="portfolio-cat">Frontend Dev</span>
+                        <span class="portfolio-tool">JavaScript • CSS</span>
+                    </div>
+                    <h3 class="portfolio-title">Veloce — Modern Storefront UI</h3>
+                    <p class="portfolio-desc">
+                        Interactive product showcase with instant filtering, dynamic state updates, and mobile-first checkout UX.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+    <div class="gallery-container">
+        <!-- Section Header -->
+        <div class="gallery-header reveal">
+            <span class="section-tag">Visual Archive</span>
+            <h2 class="section-title">Design & Build <span>Gallery</span>.</h2>
+            <p class="gallery-subtitle">
+                Snapshots of UI explorations, Figma wireframes, Canva brand graphics, and front-end builds in action.
+            </p>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+            <!-- Item 1 -->
+            <figure class="gallery-item reveal" data-src="gallery-1.jpg" data-title="Dark Fintech Interface Concept" data-caption="Figma • Interactive Dashboard Layout">
+                <img src="gallery-1.jpg" alt="Dark Fintech Interface Concept" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-tag">Figma UI</span>
+                    <h3 class="gallery-title">Dark Fintech Interface Concept</h3>
+                </figcaption>
+            </figure>
+
+            <!-- Item 2 -->
+            <figure class="gallery-item gallery-item--tall reveal" data-src="gallery-2.jpg" data-title="Responsive Design System Tokens" data-caption="Design System • Typography & Color Scale">
+                <img src="gallery-2.jpg" alt="Responsive Design System Tokens" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-tag">System</span>
+                    <h3 class="gallery-title">Responsive Design System Tokens</h3>
+                </figcaption>
+            </figure>
+
+            <!-- Item 3 -->
+            <figure class="gallery-item reveal" data-src="gallery-3.jpg" data-title="Social Campaign & Promo Kit" data-caption="Canva • Multi-Format Marketing Assets">
+                <img src="gallery-3.jpg" alt="Social Campaign & Promo Kit" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-tag">Canva</span>
+                    <h3 class="gallery-title">Social Campaign & Promo Kit</h3>
+                </figcaption>
+            </figure>
+
+            <!-- Item 4 -->
+            <figure class="gallery-item reveal" data-src="gallery-4.jpg" data-title="Animated Gradient Hero Study" data-caption="HTML5 • CSS3 • JavaScript">
+                <img src="gallery-4.jpg" alt="Animated Gradient Hero Study" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-tag">Frontend</span>
+                    <h3 class="gallery-title">Animated Gradient Hero Study</h3>
+                </figcaption>
+            </figure>
+
+            <!-- Item 5 -->
+            <figure class="gallery-item reveal" data-src="gallery-5.jpg" data-title="Mobile Onboarding Flow" data-caption="UX Flow • Low-Friction User Journey">
+                <img src="gallery-5.jpg" alt="Mobile Onboarding Flow" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-tag">UX Flow</span>
+                    <h3 class="gallery-title">Mobile Onboarding Flow</h3>
+                </figcaption>
+            </figure>
+
+            <!-- Item 6 -->
+            <figure class="gallery-item reveal" data-src="gallery-6.jpg" data-title="Component Library & Cards" data-caption="UI Kit • Accessible States & Spacing">
+                <img src="gallery-6.jpg" alt="Component Library & Cards" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-tag">UI Kit</span>
+                    <h3 class="gallery-title">Component Library & Cards</h3>
+                </figcaption>
+            </figure>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="galleryLightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg" class="lightbox-img">
+            <div class="lightbox-meta">
+                <h3 id="lightboxTitle" class="lightbox-title"></h3>
+                <p id="lightboxCaption" class="lightbox-caption"></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact-section" id="contact">
+    <div class="contact-container">
+        <!-- Left Column: Contact Info & Availability -->
+        <div class="contact-info reveal">
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Let's Build Something <span>Remarkable</span> Together.</h2>
+            <p class="contact-description">
+                Have a project in mind, need a UI/UX system in Figma or Canva, or want a high-performance front-end build? Send a message and I will get back to you promptly.
+            </p>
+
+            <div class="contact-details">
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:hello@tohamohaddis.dev" class="contact-value">e9114388@gmail.com</a>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="contact-label">Location</span>
+                        <span class="contact-value">Bangladesh • Available Worldwide</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="contact-label">Response Time</span>
+                        <span class="contact-value">Within 24 Hours</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Project Inquiry Form -->
+        <div class="contact-form-wrapper reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="clientName" class="form-label">Your Name</label>
+                        <input type="text" id="clientName" name="name" class="form-input" placeholder="Golam Toha" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="clientEmail" class="form-label">Email Address</label>
+                        <input type="email" id="clientEmail" name="email" class="form-input" placeholder="you@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="projectService" class="form-label">Service Needed</label>
+                    <select id="projectService" name="service" class="form-input form-select">
+                        <option value="UI/UX Design (Figma / Canva)">UI/UX Design (Figma / Canva)</option>
+                        <option value="Frontend Web Development">Frontend Web Development (HTML / CSS / JS)</option>
+                        <option value="Landing Page & Redesign">Landing Page & Redesign</option>
+                        <option value="Full Design-to-Code Package">Full Design-to-Code Package</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="projectMessage" class="form-label">Project Details</label>
+                    <textarea id="projectMessage" name="message" rows="4" class="form-input form-textarea" placeholder="Tell me about your goals, timeline, and scope..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-hire contact-submit">Send Inquiry</button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+    </main>
+
+    <footer class="footer" id="contact">
+    <div class="footer-container">
+        <!-- Top Row: Brand & Newsletter / Quick CTA -->
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">Toha<span>.</span></a>
+                <p class="footer-bio">
+                    Crafting high-impact digital experiences, clean interfaces, and scalable web solutions.
+                </p>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-list">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="#skills" class="footer-link">Skills</a></li>
+                        <li><a href="#projects" class="footer-link">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Connect</h4>
+                    <ul class="footer-list">
+                        <li><a href="https://github.com/e9114388-oss" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a></li>
+                        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+                        <li><a href="https://www.youtube.com/@Streamer-z9" target="_blank" rel="noopener noreferrer" class="footer-link">YouTube</a></li>
+                        <li><a href="mailto:e9114388@gmail.com" class="footer-link">Email Me</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <!-- Bottom Row: Copyright & Back to Top -->
+        <div class="footer-bottom">
+            <p class="copyright">
+                &copy; <span id="currentYear">2026</span> Golam Toha Mohaddis. All rights reserved.
+            </p>
+            <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+                Back to Top &uarr;
+            </button>
+        </div>
+    </div>
+    <!-- JavaScript -->
+    <script src="main/script.js"></script>
+</body>
+</html>
